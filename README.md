@@ -1,4 +1,4 @@
-# Project README
+# Project CRUD
 
 ## Overview
 This project demonstrates a simple CRUD application built using PHP and MySQL. It serves as a starter template for beginners who want to learn backend web development using XAMPP.
